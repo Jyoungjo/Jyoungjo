@@ -1,6 +1,5 @@
 <div align="center">
 
-# Nice To Meet You. I'm Jang Young Jo 😏
 [![Tech Blog Badge](http://img.shields.io/badge/-Tech%20blog-000000?style=flat-square&logo=Tistory&link=https://zer0b1rd.tistory.com/)](https://zer0b1rd.tistory.com/)
 [![Gmail Badge](https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=zimbote0411@gmail.com)](mailto:zimbote0411@gmail.com)
 
