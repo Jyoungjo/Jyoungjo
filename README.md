@@ -1,13 +1,11 @@
 <div align="center">
 
 # Nice To Meet You. I'm Jang Young Jo 😏
-
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FJyoungjo&count_bg=%235873FF&title_bg=%23263BFF&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
-
 [![Tech Blog Badge](http://img.shields.io/badge/-Tech%20blog-000000?style=flat-square&logo=Tistory&link=https://zer0b1rd.tistory.com/)](https://zer0b1rd.tistory.com/)
 [![Gmail Badge](https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=zimbote0411@gmail.com)](mailto:zimbote0411@gmail.com)
 
 [![Youngjo's GitHub stats](https://github-readme-stats.vercel.app/api?username=Jyoungjo&show_icons=true&theme=tokyonight)](https://github.com/Jyoungjo/github-readme-stats)
+
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=zimbote0411)](https://solved.ac/zimbote0411/)
 
 </div>
